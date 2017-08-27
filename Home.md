@@ -1,6 +1,7 @@
 ## Système de Recommandation 
 
-* [Recommender. system handbook](http://www.cs.ubbcluj.ro/~gabis/DocDiplome/SistemeDeRecomandare/Recommender_systems_handbook.pdf)
+* [Recommender. system handbook](http://www.cs.ubbcluj.ro/~gabis/DocDiplome/SistemeDeRecomandare/Recommender_systems_handbook.pdf) 
+* [TEL_RecSys](https://lirias.kuleuven.be/bitstream/123456789/476545/1/TEL_RecSys.pdf) overview
 
 
 
