@@ -1,1 +1,4 @@
-[Vers un syst`eme de recommandation pour l’apprenant `a partir d’un mod`ele s ́emantique de connaissances dans un environnement de collaboration](https://hal.archives-ouvertes.fr/hal-01405947/document)
+## papier en français
+
+[Vers un système de recommandation pour l’apprenant à partir d’un modèle sémantique de connaissances dans un environnement de collaboration](https://hal.archives-ouvertes.fr/hal-01405947/document)
+[Approche pour la recommandation de ressources pédagogiques basée sur les liens sociaux](https://hal.archives-ouvertes.fr/hal-01405948/document)
