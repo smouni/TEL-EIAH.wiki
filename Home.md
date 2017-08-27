@@ -12,4 +12,10 @@
 
 ### papier en anglais 
 
-à compléter
+* [Supporting ‘Word-of-Mouth’ Social Networks through Collaborative Information Filtering
+](http://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1008&context=itls_facpub)
+
+
+### DataSet
+
+http://www.trustlet.org/downloaded_epinions.html
