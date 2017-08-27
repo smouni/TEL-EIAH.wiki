@@ -1,0 +1,1 @@
+[Vers un syst`eme de recommandation pour l’apprenant `a partir d’un mod`ele s ́emantique de connaissances dans un environnement de collaboration](https://hal.archives-ouvertes.fr/hal-01405947/document)
