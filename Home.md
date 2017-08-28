@@ -6,7 +6,9 @@
 * [Supporting ‘Word-of-Mouth’ Social Networks through Collaborative Information Filtering
 ](http://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1008&context=itls_facpub)
 
-* [User identification across multiple social networks](https://www.researchgate.net/publication/224597148_User_identification_across_multiple_social_networks)(similarité entre utilisateur base sur leur profil)
+* [User identification across multiple social networks](https://www.researchgate.net/publication/224597148_User_identification_across_multiple_social_networks)(similarité entre utilisateur basé sur leur profil)
+
+*[Recent Developments in Document Clustering]("http://eprints.cs.vt.edu/archive/00001000/01/docclust.pdf")(Utile pour la recommandation basé sur le contenu)
 
 ### french papers
 
