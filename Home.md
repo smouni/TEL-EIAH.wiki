@@ -18,4 +18,4 @@
 
 ### DataSet
 
-http://www.trustlet.org/downloaded_epinions.html
+http://www.trustlet.org/downloaded_epinions.html(matrice de notes plus relation entre utilisateur)
