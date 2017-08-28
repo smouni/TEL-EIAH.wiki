@@ -6,7 +6,7 @@
 * [Supporting ‘Word-of-Mouth’ Social Networks through Collaborative Information Filtering
 ](http://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1008&context=itls_facpub)
 
-*[User identification across multiple social networks](https://www.researchgate.net/publication/224597148_User_identification_across_multiple_social_networks)
+* [User identification across multiple social networks](https://www.researchgate.net/publication/224597148_User_identification_across_multiple_social_networks)
 
 ### french papers
 
