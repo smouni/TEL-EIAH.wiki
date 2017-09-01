@@ -10,6 +10,9 @@
 
 * [ Recent Developments in Document Clustering](http://eprints.cs.vt.edu/archive/00001000/01/docclust.pdf)(Utile pour la recommandation basé sur le contenu)
 
+* [Context-aware Recommender Systems for
+Learning: a Survey and Future Challenges](https://lirias.kuleuven.be/bitstream/123456789/338644/3/)
+
 ### french papers
 
 * [Vers un système de recommandation pour l’apprenant à partir d’un modèle sémantique de connaissances dans un environnement de collaboration](https://hal.archives-ouvertes.fr/hal-01405947/document) (degré de maitrise d'un concept)
