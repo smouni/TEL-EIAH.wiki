@@ -17,6 +17,8 @@ Learning: a Survey and Future Challenges](https://lirias.kuleuven.be/bitstream/1
 
 * [Vers un système de recommandation pour l’apprenant à partir d’un modèle sémantique de connaissances dans un environnement de collaboration](https://hal.archives-ouvertes.fr/hal-01405947/document) (degré de maitrise d'un concept)
 * [Approche pour la recommandation de ressources pédagogiques basée sur les liens sociaux](https://hal.archives-ouvertes.fr/hal-01405948/document)(similarité sociale)
+* A hybrid recommender system for e-learning based on context awareness and sequential pattern  (context-awareness)
+* The Adaptive Ontology-Based Personalized Recommender System 
 
 
 
