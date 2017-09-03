@@ -16,11 +16,13 @@
 Learning: a Survey and Future Challenges](https://lirias.kuleuven.be/bitstream/123456789/338644/3/)
 * A hybrid recommender system for e-learning based on context awareness and sequential pattern  (context-awareness)
 * The Adaptive Ontology-Based Personalized Recommender System 
-
+* [Application of Genetic Algorithm in Solving Linear Equation Systems](https://pdfs.semanticscholar.org/a62e/d1bea684947fce63f527d7b5388867022607.pdf)(best ways to avoid the disadvantages of solving a large system of linear equations.)
 ### french papers
 
 * [Vers un système de recommandation pour l’apprenant à partir d’un modèle sémantique de connaissances dans un environnement de collaboration](https://hal.archives-ouvertes.fr/hal-01405947/document) (degré de maitrise d'un concept)
 * [Approche pour la recommandation de ressources pédagogiques basée sur les liens sociaux](https://hal.archives-ouvertes.fr/hal-01405948/document)(similarité sociale)
+
+
 
 
 ### Api for Onthologie
