@@ -4,7 +4,7 @@
 
 * [Recommender. system handbook](http://www.cs.ubbcluj.ro/~gabis/DocDiplome/SistemeDeRecomandare/Recommender_systems_handbook.pdf) 
 * [TEL_RecSys](https://lirias.kuleuven.be/bitstream/123456789/476545/1/TEL_RecSys.pdf) overview
-
+* [Hybrid Recommender Systems: Survey and Experiments](https://pdfs.semanticscholar.org/5880/b9bc3f75f4649b8ec819c3f983a14fca9927.pdf)
 * [Supporting ‘Word-of-Mouth’ Social Networks through Collaborative Information Filtering
 ](http://digitalcommons.usu.edu/cgi/viewcontent.cgi?article=1008&context=itls_facpub)
 
