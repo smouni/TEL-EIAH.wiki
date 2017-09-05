@@ -26,7 +26,9 @@ Learning: a Survey and Future Challenges](https://lirias.kuleuven.be/bitstream/1
 
 
 ### Api for Onthologie
-[Jena](http://jena.apache.org/documentation/ontology/)
+* [Jena](http://jena.apache.org/documentation/ontology/)
+* [ontop](https://github.com/ontop/ontop/wiki/ObdalibExamples)
+
 ### DataSet
 
 http://www.trustlet.org/downloaded_epinions.html(matrice de notes plus relation entre utilisateur)
